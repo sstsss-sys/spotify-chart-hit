@@ -105,121 +105,104 @@
   {
     "country": "BY",
     "type": "daily",
-    "rank": 3,
-    "previousRank": 5,
-    "peakRank": 1,
-    "appearances": 865,
-    "streams": "6273",
-    "track": "Who",
-    "artists": [
-      "Jimin"
-    ],
-    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 2,
-    "direction": "up",
-    "entryStatus": "MOVED_UP"
-  },
-  {
-    "country": "BY",
-    "type": "daily",
-    "rank": 7,
-    "previousRank": 11,
+    "rank": 8,
+    "previousRank": 7,
     "peakRank": 2,
-    "appearances": 865,
-    "streams": "4801",
+    "appearances": 866,
+    "streams": "4425",
     "track": "Be Mine",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 4,
-    "direction": "up",
-    "entryStatus": "MOVED_UP"
+    "rankChange": 1,
+    "direction": "down",
+    "entryStatus": "MOVED_DOWN"
   },
   {
     "country": "BY",
     "type": "daily",
-    "rank": 32,
-    "previousRank": 91,
-    "peakRank": 3,
-    "appearances": 823,
-    "streams": "2590",
-    "track": "Like Crazy",
+    "rank": 12,
+    "previousRank": 3,
+    "peakRank": 1,
+    "appearances": 866,
+    "streams": "3445",
+    "track": "Who",
     "artists": [
       "Jimin"
     ],
-    "image": "https://i.scdn.co/image/ab67616d00001e022b46078245d0120690eb560d",
-    "rankChange": 59,
-    "direction": "up",
-    "entryStatus": "MOVED_UP"
+    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+    "rankChange": 9,
+    "direction": "down",
+    "entryStatus": "MOVED_DOWN"
   },
   {
     "country": "BY",
     "type": "daily",
-    "rank": 45,
-    "previousRank": 82,
+    "rank": 29,
+    "previousRank": 45,
     "peakRank": 4,
-    "appearances": 123,
-    "streams": "2261",
+    "appearances": 124,
+    "streams": "2631",
     "track": "Set Me Free Pt.2",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e024f4ec2c2a865569bd4a067a4",
-    "rankChange": 37,
+    "rankChange": 16,
     "direction": "up",
     "entryStatus": "MOVED_UP"
   },
   {
     "country": "BY",
     "type": "daily",
-    "rank": 94,
-    "previousRank": -1,
+    "rank": 48,
+    "previousRank": 32,
+    "peakRank": 3,
+    "appearances": 824,
+    "streams": "2137",
+    "track": "Like Crazy",
+    "artists": [
+      "Jimin"
+    ],
+    "image": "https://i.scdn.co/image/ab67616d00001e022b46078245d0120690eb560d",
+    "rankChange": 16,
+    "direction": "down",
+    "entryStatus": "MOVED_DOWN"
+  },
+  {
+    "country": "BY",
+    "type": "daily",
+    "rank": 147,
+    "previousRank": 94,
     "peakRank": 5,
-    "appearances": 530,
-    "streams": "1650",
+    "appearances": 531,
+    "streams": "1243",
     "track": "Slow Dance (feat. Sofia Carson)",
     "artists": [
       "Jimin",
       "Sofia Carson"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 95,
+    "rankChange": 53,
     "direction": "down",
-    "entryStatus": "RE_ENTRY"
+    "entryStatus": "MOVED_DOWN"
   },
   {
     "country": "BY",
     "type": "daily",
-    "rank": 107,
-    "previousRank": -1,
+    "rank": 157,
+    "previousRank": 107,
     "peakRank": 4,
-    "appearances": 642,
-    "streams": "1552",
+    "appearances": 643,
+    "streams": "1221",
     "track": "Rebirth (Intro)",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 108,
+    "rankChange": 50,
     "direction": "down",
-    "entryStatus": "RE_ENTRY"
-  },
-  {
-    "country": "BY",
-    "type": "daily",
-    "rank": 156,
-    "previousRank": -1,
-    "peakRank": 60,
-    "appearances": 31,
-    "streams": "1260",
-    "track": "Closer Than This",
-    "artists": [
-      "Jimin"
-    ],
-    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 157,
-    "direction": "down",
-    "entryStatus": "RE_ENTRY"
+    "entryStatus": "MOVED_DOWN"
   }
 ]
