@@ -298,149 +298,289 @@
     ]
   },
   "song": {
-    "dailyLastUpdate": "2026-12-01",
+    "dailyLastUpdate": "2026-12-02",
     "weeklyLastUpdate": "2026-11-26",
     "daily": [
       {
         "country": "BY",
         "type": "daily",
-        "rank": 8,
-        "previousRank": 7,
-        "peakRank": 2,
-        "appearances": 866,
-        "streams": "4425",
-        "track": "Be Mine",
-        "artists": [
-          "Jimin"
-        ],
-        "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-        "rankChange": 1,
-        "direction": "down",
-        "entryStatus": "MOVED_DOWN",
-        "songGroup": "MUSE",
-        "previousStreams": 4801,
-        "streamChange": -376
-      },
-      {
-        "country": "BY",
-        "type": "daily",
-        "rank": 12,
-        "previousRank": 3,
+        "rank": 3,
+        "previousRank": 12,
         "peakRank": 1,
-        "appearances": 866,
-        "streams": "3445",
+        "appearances": 867,
+        "streams": "7419",
         "track": "Who",
         "artists": [
           "Jimin"
         ],
         "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
         "rankChange": 9,
-        "direction": "down",
-        "entryStatus": "MOVED_DOWN",
+        "direction": "up",
+        "entryStatus": "MOVED_UP",
         "songGroup": "MUSE",
-        "previousStreams": 6273,
-        "streamChange": -2828
+        "previousStreams": 3445,
+        "streamChange": 3974
       },
       {
         "country": "BY",
         "type": "daily",
-        "rank": 29,
-        "previousRank": 45,
+        "rank": 7,
+        "previousRank": 8,
+        "peakRank": 2,
+        "appearances": 867,
+        "streams": "4875",
+        "track": "Be Mine",
+        "artists": [
+          "Jimin"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+        "rankChange": 1,
+        "direction": "up",
+        "entryStatus": "MOVED_UP",
+        "songGroup": "MUSE",
+        "previousStreams": 4425,
+        "streamChange": 450
+      },
+      {
+        "country": "BY",
+        "type": "daily",
+        "rank": 40,
+        "previousRank": 29,
         "peakRank": 4,
-        "appearances": 124,
-        "streams": "2631",
+        "appearances": 125,
+        "streams": "2411",
         "track": "Set Me Free Pt.2",
         "artists": [
           "Jimin"
         ],
         "image": "https://i.scdn.co/image/ab67616d00001e024f4ec2c2a865569bd4a067a4",
-        "rankChange": 16,
-        "direction": "up",
-        "entryStatus": "MOVED_UP",
+        "rankChange": 11,
+        "direction": "down",
+        "entryStatus": "MOVED_DOWN",
         "songGroup": "FACE",
-        "previousStreams": 2261,
-        "streamChange": 370
+        "previousStreams": 2631,
+        "streamChange": -220
       },
       {
         "country": "BY",
         "type": "daily",
-        "rank": 48,
-        "previousRank": 32,
+        "rank": 44,
+        "previousRank": 48,
         "peakRank": 3,
-        "appearances": 824,
-        "streams": "2137",
+        "appearances": 825,
+        "streams": "2345",
         "track": "Like Crazy",
         "artists": [
           "Jimin"
         ],
         "image": "https://i.scdn.co/image/ab67616d00001e022b46078245d0120690eb560d",
-        "rankChange": 16,
-        "direction": "down",
-        "entryStatus": "MOVED_DOWN",
+        "rankChange": 4,
+        "direction": "up",
+        "entryStatus": "MOVED_UP",
         "songGroup": "FACE",
-        "previousStreams": 2590,
-        "streamChange": -453
+        "previousStreams": 2137,
+        "streamChange": 208
       },
       {
         "country": "BY",
         "type": "daily",
-        "rank": 147,
-        "previousRank": 94,
+        "rank": 127,
+        "previousRank": 157,
+        "peakRank": 4,
+        "appearances": 644,
+        "streams": "1399",
+        "track": "Rebirth (Intro)",
+        "artists": [
+          "Jimin"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+        "rankChange": 30,
+        "direction": "up",
+        "entryStatus": "MOVED_UP",
+        "songGroup": "MUSE",
+        "previousStreams": 1221,
+        "streamChange": 178
+      },
+      {
+        "country": "BY",
+        "type": "daily",
+        "rank": 153,
+        "previousRank": 147,
         "peakRank": 5,
-        "appearances": 531,
-        "streams": "1243",
+        "appearances": 532,
+        "streams": "1284",
         "track": "Slow Dance (feat. Sofia Carson)",
         "artists": [
           "Jimin",
           "Sofia Carson"
         ],
         "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-        "rankChange": 53,
+        "rankChange": 6,
         "direction": "down",
         "entryStatus": "MOVED_DOWN",
         "songGroup": "FEATURE",
-        "previousStreams": 1650,
-        "streamChange": -407
+        "previousStreams": 1243,
+        "streamChange": 41
       },
       {
-        "country": "BY",
+        "country": "CL",
         "type": "daily",
-        "rank": 157,
-        "previousRank": 107,
-        "peakRank": 4,
-        "appearances": 643,
-        "streams": "1221",
-        "track": "Rebirth (Intro)",
-        "artists": [
-          "Jimin"
-        ],
-        "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-        "rankChange": 50,
-        "direction": "down",
-        "entryStatus": "MOVED_DOWN",
-        "songGroup": "MUSE",
-        "previousStreams": 1552,
-        "streamChange": -331
-      },
-      {
-        "country": "KR",
-        "type": "daily",
-        "rank": 8,
-        "previousRank": 7,
+        "rank": 46,
+        "previousRank": -1,
         "peakRank": 1,
-        "appearances": 866,
-        "streams": "57775",
+        "appearances": 806,
+        "streams": "63438",
         "track": "Who",
         "artists": [
           "Jimin"
         ],
         "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-        "rankChange": 1,
+        "rankChange": 47,
         "direction": "down",
-        "entryStatus": "MOVED_DOWN",
+        "entryStatus": "RE_ENTRY",
         "songGroup": "MUSE",
-        "previousStreams": 58918,
-        "streamChange": -1143
+        "previousStreams": 0,
+        "streamChange": 63438
+      },
+      {
+        "country": "CR",
+        "type": "daily",
+        "rank": 43,
+        "previousRank": -1,
+        "peakRank": 1,
+        "appearances": 850,
+        "streams": "12809",
+        "track": "Who",
+        "artists": [
+          "Jimin"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+        "rankChange": 44,
+        "direction": "down",
+        "entryStatus": "RE_ENTRY",
+        "songGroup": "MUSE",
+        "previousStreams": 0,
+        "streamChange": 12809
+      },
+      {
+        "country": "JP",
+        "type": "daily",
+        "rank": 76,
+        "previousRank": -1,
+        "peakRank": 1,
+        "appearances": 866,
+        "streams": "80622",
+        "track": "Who",
+        "artists": [
+          "Jimin"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+        "rankChange": 77,
+        "direction": "down",
+        "entryStatus": "RE_ENTRY",
+        "songGroup": "MUSE",
+        "previousStreams": 0,
+        "streamChange": 80622
+      },
+      {
+        "country": "KR",
+        "type": "daily",
+        "rank": 6,
+        "previousRank": 8,
+        "peakRank": 1,
+        "appearances": 867,
+        "streams": "60696",
+        "track": "Who",
+        "artists": [
+          "Jimin"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+        "rankChange": 2,
+        "direction": "up",
+        "entryStatus": "MOVED_UP",
+        "songGroup": "MUSE",
+        "previousStreams": 57775,
+        "streamChange": 2921
+      },
+      {
+        "country": "PY",
+        "type": "daily",
+        "rank": 51,
+        "previousRank": -1,
+        "peakRank": 1,
+        "appearances": 793,
+        "streams": "7625",
+        "track": "Who",
+        "artists": [
+          "Jimin"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+        "rankChange": 52,
+        "direction": "down",
+        "entryStatus": "RE_ENTRY",
+        "songGroup": "MUSE",
+        "previousStreams": 0,
+        "streamChange": 7625
+      },
+      {
+        "country": "SG",
+        "type": "daily",
+        "rank": 10,
+        "previousRank": -1,
+        "peakRank": 1,
+        "appearances": 865,
+        "streams": "24523",
+        "track": "Who",
+        "artists": [
+          "Jimin"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+        "rankChange": 11,
+        "direction": "down",
+        "entryStatus": "RE_ENTRY",
+        "songGroup": "MUSE",
+        "previousStreams": 0,
+        "streamChange": 24523
+      },
+      {
+        "country": "TW",
+        "type": "daily",
+        "rank": 68,
+        "previousRank": -1,
+        "peakRank": 1,
+        "appearances": 848,
+        "streams": "18891",
+        "track": "Who",
+        "artists": [
+          "Jimin"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+        "rankChange": 69,
+        "direction": "down",
+        "entryStatus": "RE_ENTRY",
+        "songGroup": "MUSE",
+        "previousStreams": 0,
+        "streamChange": 18891
+      },
+      {
+        "country": "UY",
+        "type": "daily",
+        "rank": 48,
+        "previousRank": -1,
+        "peakRank": 10,
+        "appearances": 646,
+        "streams": "6483",
+        "track": "Who",
+        "artists": [
+          "Jimin"
+        ],
+        "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+        "rankChange": 49,
+        "direction": "down",
+        "entryStatus": "RE_ENTRY",
+        "songGroup": "MUSE",
+        "previousStreams": 0,
+        "streamChange": 6483
       }
     ],
     "weekly": [
