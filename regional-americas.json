@@ -71,68 +71,68 @@
     "country": "CL",
     "type": "daily",
     "rank": 46,
-    "previousRank": -1,
+    "previousRank": 46,
     "peakRank": 1,
-    "appearances": 806,
-    "streams": "63438",
+    "appearances": 807,
+    "streams": "66520",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 47,
-    "direction": "down",
-    "entryStatus": "RE_ENTRY"
+    "rankChange": 0,
+    "direction": "=",
+    "entryStatus": "NO_CHANGE"
   },
   {
     "country": "CR",
     "type": "daily",
-    "rank": 43,
-    "previousRank": -1,
+    "rank": 45,
+    "previousRank": 43,
     "peakRank": 1,
-    "appearances": 850,
-    "streams": "12809",
+    "appearances": 851,
+    "streams": "13067",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 44,
+    "rankChange": 2,
     "direction": "down",
-    "entryStatus": "RE_ENTRY"
+    "entryStatus": "MOVED_DOWN"
   },
   {
     "country": "PY",
     "type": "daily",
-    "rank": 51,
-    "previousRank": -1,
+    "rank": 90,
+    "previousRank": 51,
     "peakRank": 1,
-    "appearances": 793,
-    "streams": "7625",
+    "appearances": 794,
+    "streams": "7227",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 52,
+    "rankChange": 39,
     "direction": "down",
-    "entryStatus": "RE_ENTRY"
+    "entryStatus": "MOVED_DOWN"
   },
   {
     "country": "UY",
     "type": "daily",
-    "rank": 48,
-    "previousRank": -1,
+    "rank": 131,
+    "previousRank": 48,
     "peakRank": 10,
-    "appearances": 646,
-    "streams": "6483",
+    "appearances": 647,
+    "streams": "4481",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 49,
+    "rankChange": 83,
     "direction": "down",
-    "entryStatus": "RE_ENTRY"
+    "entryStatus": "MOVED_DOWN"
   }
 ]
