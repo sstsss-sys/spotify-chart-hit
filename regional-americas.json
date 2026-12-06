@@ -70,69 +70,69 @@
   {
     "country": "CL",
     "type": "daily",
-    "rank": 49,
-    "previousRank": 46,
+    "rank": 39,
+    "previousRank": 49,
     "peakRank": 1,
-    "appearances": 808,
-    "streams": "68769",
+    "appearances": 809,
+    "streams": "65185",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 3,
-    "direction": "down",
-    "entryStatus": "MOVED_DOWN"
+    "rankChange": 10,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
   },
   {
     "country": "CR",
     "type": "daily",
-    "rank": 51,
-    "previousRank": 45,
+    "rank": 59,
+    "previousRank": 51,
     "peakRank": 1,
-    "appearances": 852,
-    "streams": "12792",
+    "appearances": 853,
+    "streams": "12275",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 6,
+    "rankChange": 8,
     "direction": "down",
     "entryStatus": "MOVED_DOWN"
   },
   {
     "country": "PY",
     "type": "daily",
-    "rank": 55,
-    "previousRank": 90,
+    "rank": 37,
+    "previousRank": 55,
     "peakRank": 1,
-    "appearances": 795,
-    "streams": "8999",
+    "appearances": 796,
+    "streams": "11770",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 35,
+    "rankChange": 18,
     "direction": "up",
     "entryStatus": "MOVED_UP"
   },
   {
     "country": "VE",
     "type": "daily",
-    "rank": 8,
-    "previousRank": -1,
+    "rank": 6,
+    "previousRank": 8,
     "peakRank": 1,
-    "appearances": 826,
-    "streams": "21636",
+    "appearances": 827,
+    "streams": "22020",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 9,
-    "direction": "down",
-    "entryStatus": "RE_ENTRY"
+    "rankChange": 2,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
   }
 ]

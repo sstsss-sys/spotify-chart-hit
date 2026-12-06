@@ -105,69 +105,103 @@
   {
     "country": "BY",
     "type": "daily",
-    "rank": 6,
-    "previousRank": 3,
+    "rank": 3,
+    "previousRank": 6,
     "peakRank": 1,
-    "appearances": 869,
-    "streams": "6027",
+    "appearances": 870,
+    "streams": "7605",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
     "rankChange": 3,
-    "direction": "down",
-    "entryStatus": "MOVED_DOWN"
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
   },
   {
     "country": "BY",
     "type": "daily",
-    "rank": 17,
-    "previousRank": 8,
+    "rank": 11,
+    "previousRank": 17,
     "peakRank": 2,
-    "appearances": 869,
-    "streams": "3687",
+    "appearances": 870,
+    "streams": "4060",
     "track": "Be Mine",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 9,
-    "direction": "down",
-    "entryStatus": "MOVED_DOWN"
+    "rankChange": 6,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
   },
   {
     "country": "BY",
     "type": "daily",
-    "rank": 86,
-    "previousRank": 29,
+    "rank": 40,
+    "previousRank": 86,
     "peakRank": 4,
-    "appearances": 127,
-    "streams": "1945",
+    "appearances": 128,
+    "streams": "2738",
     "track": "Set Me Free Pt.2",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e024f4ec2c2a865569bd4a067a4",
-    "rankChange": 57,
-    "direction": "down",
-    "entryStatus": "MOVED_DOWN"
+    "rankChange": 46,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
   },
   {
     "country": "BY",
     "type": "daily",
-    "rank": 112,
-    "previousRank": 39,
+    "rank": 71,
+    "previousRank": 112,
     "peakRank": 3,
-    "appearances": 827,
-    "streams": "1702",
+    "appearances": 828,
+    "streams": "2200",
     "track": "Like Crazy",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e022b46078245d0120690eb560d",
-    "rankChange": 73,
+    "rankChange": 41,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
+  },
+  {
+    "country": "BY",
+    "type": "daily",
+    "rank": 200,
+    "previousRank": -1,
+    "peakRank": 60,
+    "appearances": 32,
+    "streams": "1338",
+    "track": "Closer Than This",
+    "artists": [
+      "Jimin"
+    ],
+    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+    "rankChange": 201,
     "direction": "down",
-    "entryStatus": "MOVED_DOWN"
+    "entryStatus": "RE_ENTRY"
+  },
+  {
+    "country": "CZ",
+    "type": "daily",
+    "rank": 185,
+    "previousRank": -1,
+    "peakRank": 1,
+    "appearances": 526,
+    "streams": "11778",
+    "track": "Who",
+    "artists": [
+      "Jimin"
+    ],
+    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+    "rankChange": 186,
+    "direction": "down",
+    "entryStatus": "RE_ENTRY"
   }
 ]
