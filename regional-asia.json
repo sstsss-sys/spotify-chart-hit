@@ -87,120 +87,120 @@
   {
     "country": "JP",
     "type": "daily",
-    "rank": 67,
-    "previousRank": 92,
+    "rank": 71,
+    "previousRank": 67,
     "peakRank": 1,
-    "appearances": 871,
-    "streams": "81323",
+    "appearances": 872,
+    "streams": "80434",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 25,
+    "rankChange": 4,
+    "direction": "down",
+    "entryStatus": "MOVED_DOWN"
+  },
+  {
+    "country": "KZ",
+    "type": "daily",
+    "rank": 79,
+    "previousRank": 80,
+    "peakRank": 1,
+    "appearances": 649,
+    "streams": "7285",
+    "track": "Who",
+    "artists": [
+      "Jimin"
+    ],
+    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+    "rankChange": 1,
     "direction": "up",
     "entryStatus": "MOVED_UP"
   },
   {
     "country": "KZ",
     "type": "daily",
-    "rank": 80,
-    "previousRank": 143,
-    "peakRank": 1,
-    "appearances": 648,
-    "streams": "6798",
-    "track": "Who",
-    "artists": [
-      "Jimin"
-    ],
-    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 63,
-    "direction": "up",
-    "entryStatus": "MOVED_UP"
-  },
-  {
-    "country": "KZ",
-    "type": "daily",
-    "rank": 145,
-    "previousRank": 190,
+    "rank": 109,
+    "previousRank": 145,
     "peakRank": 2,
-    "appearances": 512,
-    "streams": "5371",
+    "appearances": 513,
+    "streams": "6449",
     "track": "Be Mine",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 45,
+    "rankChange": 36,
     "direction": "up",
     "entryStatus": "MOVED_UP"
   },
   {
     "country": "SG",
     "type": "daily",
-    "rank": 8,
-    "previousRank": 5,
+    "rank": 5,
+    "previousRank": 8,
     "peakRank": 1,
-    "appearances": 870,
-    "streams": "24835",
+    "appearances": 871,
+    "streams": "26283",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
     "rankChange": 3,
-    "direction": "down",
-    "entryStatus": "MOVED_DOWN"
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
   },
   {
     "country": "KR",
     "type": "daily",
-    "rank": 10,
-    "previousRank": 8,
+    "rank": 8,
+    "previousRank": 10,
     "peakRank": 1,
-    "appearances": 872,
-    "streams": "51148",
+    "appearances": 873,
+    "streams": "56613",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
     "rankChange": 2,
-    "direction": "down",
-    "entryStatus": "MOVED_DOWN"
-  },
-  {
-    "country": "TW",
-    "type": "daily",
-    "rank": 74,
-    "previousRank": 89,
-    "peakRank": 1,
-    "appearances": 853,
-    "streams": "18674",
-    "track": "Who",
-    "artists": [
-      "Jimin"
-    ],
-    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 15,
     "direction": "up",
     "entryStatus": "MOVED_UP"
   },
   {
-    "country": "TH",
+    "country": "TW",
     "type": "daily",
-    "rank": 141,
-    "previousRank": 129,
+    "rank": 105,
+    "previousRank": 74,
     "peakRank": 1,
-    "appearances": 823,
-    "streams": "41689",
+    "appearances": 854,
+    "streams": "16938",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 12,
+    "rankChange": 31,
     "direction": "down",
     "entryStatus": "MOVED_DOWN"
+  },
+  {
+    "country": "TH",
+    "type": "daily",
+    "rank": 139,
+    "previousRank": 141,
+    "peakRank": 1,
+    "appearances": 824,
+    "streams": "41846",
+    "track": "Who",
+    "artists": [
+      "Jimin"
+    ],
+    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+    "rankChange": 2,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
   }
 ]
