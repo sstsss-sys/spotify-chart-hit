@@ -1,5 +1,5 @@
 {
-  "dailyLastUpdate": "2026-12-06",
+  "dailyLastUpdate": "2026-12-07",
   "weeklyLastUpdate": "2026-12-03",
   "entries": [
     {
@@ -18,15 +18,15 @@
     {
       "country": "BY",
       "type": "daily",
-      "rank": 9,
-      "previousRank": 15,
+      "rank": 11,
+      "previousRank": 9,
       "peakRank": 1,
-      "appearances": 1035,
+      "appearances": 1036,
       "artist": "Jimin",
       "image": "https://i.scdn.co/image/ab67616100005174cf3a9c35db52ba44f3b921e3",
-      "rankChange": 6,
-      "direction": "up",
-      "entryStatus": "MOVED_UP"
+      "rankChange": 2,
+      "direction": "down",
+      "entryStatus": "MOVED_DOWN"
     },
     {
       "country": "JP",
@@ -44,15 +44,15 @@
     {
       "country": "JP",
       "type": "daily",
-      "rank": 132,
-      "previousRank": 125,
+      "rank": 124,
+      "previousRank": 132,
       "peakRank": 13,
-      "appearances": 1376,
+      "appearances": 1377,
       "artist": "Jimin",
       "image": "https://i.scdn.co/image/ab67616100005174cf3a9c35db52ba44f3b921e3",
-      "rankChange": 7,
-      "direction": "down",
-      "entryStatus": "MOVED_DOWN"
+      "rankChange": 8,
+      "direction": "up",
+      "entryStatus": "MOVED_UP"
     },
     {
       "country": "KR",
@@ -70,10 +70,10 @@
     {
       "country": "KR",
       "type": "daily",
-      "rank": 34,
-      "previousRank": 30,
+      "rank": 38,
+      "previousRank": 34,
       "peakRank": 1,
-      "appearances": 1583,
+      "appearances": 1584,
       "artist": "Jimin",
       "image": "https://i.scdn.co/image/ab67616100005174cf3a9c35db52ba44f3b921e3",
       "rankChange": 4,
@@ -83,15 +83,15 @@
     {
       "country": "KZ",
       "type": "daily",
-      "rank": 191,
-      "previousRank": -1,
+      "rank": 163,
+      "previousRank": 191,
       "peakRank": 1,
-      "appearances": 1016,
+      "appearances": 1017,
       "artist": "Jimin",
       "image": "https://i.scdn.co/image/ab67616100005174cf3a9c35db52ba44f3b921e3",
-      "rankChange": 192,
-      "direction": "down",
-      "entryStatus": "RE_ENTRY"
+      "rankChange": 28,
+      "direction": "up",
+      "entryStatus": "MOVED_UP"
     },
     {
       "country": "SG",
@@ -109,15 +109,28 @@
     {
       "country": "SG",
       "type": "daily",
-      "rank": 118,
-      "previousRank": 137,
+      "rank": 131,
+      "previousRank": 118,
       "peakRank": 2,
-      "appearances": 1410,
+      "appearances": 1411,
       "artist": "Jimin",
       "image": "https://i.scdn.co/image/ab67616100005174cf3a9c35db52ba44f3b921e3",
-      "rankChange": 19,
-      "direction": "up",
-      "entryStatus": "MOVED_UP"
+      "rankChange": 13,
+      "direction": "down",
+      "entryStatus": "MOVED_DOWN"
+    },
+    {
+      "country": "TH",
+      "type": "daily",
+      "rank": 195,
+      "previousRank": -1,
+      "peakRank": 1,
+      "appearances": 1401,
+      "artist": "Jimin",
+      "image": "https://i.scdn.co/image/ab67616100005174cf3a9c35db52ba44f3b921e3",
+      "rankChange": 196,
+      "direction": "down",
+      "entryStatus": "RE_ENTRY"
     },
     {
       "country": "TW",
@@ -135,15 +148,15 @@
     {
       "country": "TW",
       "type": "daily",
-      "rank": 171,
-      "previousRank": 169,
+      "rank": 148,
+      "previousRank": 171,
       "peakRank": 4,
-      "appearances": 1318,
+      "appearances": 1319,
       "artist": "Jimin",
       "image": "https://i.scdn.co/image/ab67616100005174cf3a9c35db52ba44f3b921e3",
-      "rankChange": 2,
-      "direction": "down",
-      "entryStatus": "MOVED_DOWN"
+      "rankChange": 23,
+      "direction": "up",
+      "entryStatus": "MOVED_UP"
     },
     {
       "country": "VE",
@@ -161,13 +174,13 @@
     {
       "country": "VE",
       "type": "daily",
-      "rank": 102,
+      "rank": 123,
       "previousRank": -1,
-      "peakRank": 102,
+      "peakRank": 123,
       "appearances": 1,
       "artist": "Jimin",
       "image": "https://i.scdn.co/image/ab67616100005174cf3a9c35db52ba44f3b921e3",
-      "rankChange": 103,
+      "rankChange": 124,
       "direction": "down",
       "entryStatus": "NEW_ENTRY"
     }
