@@ -70,35 +70,69 @@
   {
     "country": "CL",
     "type": "daily",
-    "rank": 45,
-    "previousRank": 32,
+    "rank": 31,
+    "previousRank": 45,
     "peakRank": 1,
-    "appearances": 814,
-    "streams": "60184",
+    "appearances": 815,
+    "streams": "71221",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 13,
-    "direction": "down",
-    "entryStatus": "MOVED_DOWN"
+    "rankChange": 14,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
   },
   {
-    "country": "VE",
+    "country": "CR",
     "type": "daily",
-    "rank": 20,
-    "previousRank": 15,
+    "rank": 129,
+    "previousRank": -1,
     "peakRank": 1,
-    "appearances": 832,
-    "streams": "16101",
+    "appearances": 858,
+    "streams": "8573",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 5,
+    "rankChange": 130,
     "direction": "down",
-    "entryStatus": "MOVED_DOWN"
+    "entryStatus": "RE_ENTRY"
+  },
+  {
+    "country": "PY",
+    "type": "daily",
+    "rank": 173,
+    "previousRank": -1,
+    "peakRank": 1,
+    "appearances": 800,
+    "streams": "4085",
+    "track": "Who",
+    "artists": [
+      "Jimin"
+    ],
+    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+    "rankChange": 174,
+    "direction": "down",
+    "entryStatus": "RE_ENTRY"
+  },
+  {
+    "country": "UY",
+    "type": "daily",
+    "rank": 55,
+    "previousRank": -1,
+    "peakRank": 10,
+    "appearances": 650,
+    "streams": "7097",
+    "track": "Who",
+    "artists": [
+      "Jimin"
+    ],
+    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+    "rankChange": 56,
+    "direction": "down",
+    "entryStatus": "RE_ENTRY"
   }
 ]
