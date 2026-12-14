@@ -73,8 +73,8 @@
     "rank": 3,
     "previousRank": 3,
     "peakRank": 1,
-    "appearances": 877,
-    "streams": "7720",
+    "appearances": 878,
+    "streams": "7644",
     "track": "Who",
     "artists": [
       "Jimin"
@@ -87,45 +87,45 @@
   {
     "country": "BY",
     "type": "daily",
-    "rank": 7,
-    "previousRank": 8,
+    "rank": 9,
+    "previousRank": 7,
     "peakRank": 2,
-    "appearances": 877,
-    "streams": "5139",
+    "appearances": 878,
+    "streams": "3841",
     "track": "Be Mine",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 1,
-    "direction": "up",
-    "entryStatus": "MOVED_UP"
-  },
-  {
-    "country": "BY",
-    "type": "daily",
-    "rank": 48,
-    "previousRank": 22,
-    "peakRank": 4,
-    "appearances": 135,
-    "streams": "2449",
-    "track": "Set Me Free Pt.2",
-    "artists": [
-      "Jimin"
-    ],
-    "image": "https://i.scdn.co/image/ab67616d00001e024f4ec2c2a865569bd4a067a4",
-    "rankChange": 26,
+    "rankChange": 2,
     "direction": "down",
     "entryStatus": "MOVED_DOWN"
   },
   {
     "country": "BY",
     "type": "daily",
-    "rank": 54,
-    "previousRank": 43,
+    "rank": 26,
+    "previousRank": 48,
+    "peakRank": 4,
+    "appearances": 136,
+    "streams": "2613",
+    "track": "Set Me Free Pt.2",
+    "artists": [
+      "Jimin"
+    ],
+    "image": "https://i.scdn.co/image/ab67616d00001e024f4ec2c2a865569bd4a067a4",
+    "rankChange": 22,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
+  },
+  {
+    "country": "BY",
+    "type": "daily",
+    "rank": 65,
+    "previousRank": 54,
     "peakRank": 3,
-    "appearances": 835,
-    "streams": "2323",
+    "appearances": 836,
+    "streams": "1924",
     "track": "Like Crazy",
     "artists": [
       "Jimin"
@@ -134,57 +134,5 @@
     "rankChange": 11,
     "direction": "down",
     "entryStatus": "MOVED_DOWN"
-  },
-  {
-    "country": "BY",
-    "type": "daily",
-    "rank": 132,
-    "previousRank": 155,
-    "peakRank": 5,
-    "appearances": 537,
-    "streams": "1521",
-    "track": "Slow Dance (feat. Sofia Carson)",
-    "artists": [
-      "Jimin",
-      "Sofia Carson"
-    ],
-    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 23,
-    "direction": "up",
-    "entryStatus": "MOVED_UP"
-  },
-  {
-    "country": "BY",
-    "type": "daily",
-    "rank": 143,
-    "previousRank": -1,
-    "peakRank": 60,
-    "appearances": 33,
-    "streams": "1491",
-    "track": "Closer Than This",
-    "artists": [
-      "Jimin"
-    ],
-    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 144,
-    "direction": "down",
-    "entryStatus": "RE_ENTRY"
-  },
-  {
-    "country": "BY",
-    "type": "daily",
-    "rank": 162,
-    "previousRank": 171,
-    "peakRank": 4,
-    "appearances": 649,
-    "streams": "1425",
-    "track": "Rebirth (Intro)",
-    "artists": [
-      "Jimin"
-    ],
-    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 9,
-    "direction": "up",
-    "entryStatus": "MOVED_UP"
   }
 ]
