@@ -2,26 +2,26 @@
   {
     "country": "VE",
     "type": "weekly",
-    "rank": 121,
-    "previousRank": 160,
+    "rank": 158,
+    "previousRank": 121,
     "peakRank": 4,
-    "appearances": 193,
+    "appearances": 194,
     "artist": "Jimin",
     "image": "https://i.scdn.co/image/ab67616100005174cf3a9c35db52ba44f3b921e3",
-    "rankChange": 39,
-    "direction": "up",
-    "entryStatus": "MOVED_UP"
+    "rankChange": 37,
+    "direction": "down",
+    "entryStatus": "MOVED_DOWN"
   },
   {
     "country": "VE",
     "type": "daily",
-    "rank": 154,
+    "rank": 148,
     "previousRank": -1,
-    "peakRank": 154,
+    "peakRank": 148,
     "appearances": 1,
     "artist": "Jimin",
     "image": "https://i.scdn.co/image/ab67616100005174cf3a9c35db52ba44f3b921e3",
-    "rankChange": 155,
+    "rankChange": 149,
     "direction": "down",
     "entryStatus": "NEW_ENTRY"
   }
