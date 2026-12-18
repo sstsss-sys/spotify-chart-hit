@@ -5,8 +5,8 @@
     "rank": 3,
     "previousRank": 3,
     "peakRank": 1,
-    "appearances": 125,
-    "streams": "50281",
+    "appearances": 126,
+    "streams": "50845",
     "track": "Who",
     "artists": [
       "Jimin"
@@ -19,113 +19,28 @@
   {
     "country": "BY",
     "type": "weekly",
-    "rank": 9,
+    "rank": 7,
     "previousRank": 9,
     "peakRank": 2,
-    "appearances": 125,
-    "streams": "27723",
+    "appearances": 126,
+    "streams": "29115",
     "track": "Be Mine",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 0,
-    "direction": "=",
-    "entryStatus": "NO_CHANGE"
-  },
-  {
-    "country": "BY",
-    "type": "weekly",
-    "rank": 43,
-    "previousRank": 48,
-    "peakRank": 7,
-    "appearances": 18,
-    "streams": "16396",
-    "track": "Set Me Free Pt.2",
-    "artists": [
-      "Jimin"
-    ],
-    "image": "https://i.scdn.co/image/ab67616d00001e024f4ec2c2a865569bd4a067a4",
-    "rankChange": 5,
+    "rankChange": 2,
     "direction": "up",
     "entryStatus": "MOVED_UP"
   },
   {
     "country": "BY",
     "type": "weekly",
-    "rank": 63,
-    "previousRank": 52,
-    "peakRank": 4,
-    "appearances": 120,
-    "streams": "14179",
-    "track": "Like Crazy",
-    "artists": [
-      "Jimin"
-    ],
-    "image": "https://i.scdn.co/image/ab67616d00001e022b46078245d0120690eb560d",
-    "rankChange": 11,
-    "direction": "down",
-    "entryStatus": "MOVED_DOWN"
-  },
-  {
-    "country": "BY",
-    "type": "daily",
-    "rank": 3,
-    "previousRank": 3,
-    "peakRank": 1,
-    "appearances": 881,
-    "streams": "6607",
-    "track": "Who",
-    "artists": [
-      "Jimin"
-    ],
-    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 0,
-    "direction": "=",
-    "entryStatus": "NO_CHANGE"
-  },
-  {
-    "country": "BY",
-    "type": "daily",
-    "rank": 7,
-    "previousRank": 7,
-    "peakRank": 2,
-    "appearances": 881,
-    "streams": "3887",
-    "track": "Be Mine",
-    "artists": [
-      "Jimin"
-    ],
-    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 0,
-    "direction": "=",
-    "entryStatus": "NO_CHANGE"
-  },
-  {
-    "country": "BY",
-    "type": "daily",
-    "rank": 43,
-    "previousRank": 41,
-    "peakRank": 3,
-    "appearances": 839,
-    "streams": "2084",
-    "track": "Like Crazy",
-    "artists": [
-      "Jimin"
-    ],
-    "image": "https://i.scdn.co/image/ab67616d00001e022b46078245d0120690eb560d",
-    "rankChange": 2,
-    "direction": "down",
-    "entryStatus": "MOVED_DOWN"
-  },
-  {
-    "country": "BY",
-    "type": "daily",
-    "rank": 54,
-    "previousRank": 51,
-    "peakRank": 4,
-    "appearances": 139,
-    "streams": "1898",
+    "rank": 46,
+    "previousRank": 43,
+    "peakRank": 7,
+    "appearances": 19,
+    "streams": "15679",
     "track": "Set Me Free Pt.2",
     "artists": [
       "Jimin"
@@ -137,36 +52,121 @@
   },
   {
     "country": "BY",
-    "type": "daily",
-    "rank": 157,
-    "previousRank": 123,
-    "peakRank": 5,
-    "appearances": 540,
-    "streams": "1205",
+    "type": "weekly",
+    "rank": 54,
+    "previousRank": 63,
+    "peakRank": 4,
+    "appearances": 121,
+    "streams": "14773",
+    "track": "Like Crazy",
+    "artists": [
+      "Jimin"
+    ],
+    "image": "https://i.scdn.co/image/ab67616d00001e022b46078245d0120690eb560d",
+    "rankChange": 9,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
+  },
+  {
+    "country": "BY",
+    "type": "weekly",
+    "rank": 161,
+    "previousRank": -1,
+    "peakRank": 7,
+    "appearances": 86,
+    "streams": "8782",
     "track": "Slow Dance (feat. Sofia Carson)",
     "artists": [
       "Jimin",
       "Sofia Carson"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 34,
+    "rankChange": 162,
+    "direction": "down",
+    "entryStatus": "RE_ENTRY"
+  },
+  {
+    "country": "BY",
+    "type": "weekly",
+    "rank": 167,
+    "previousRank": -1,
+    "peakRank": 6,
+    "appearances": 97,
+    "streams": "8626",
+    "track": "Rebirth (Intro)",
+    "artists": [
+      "Jimin"
+    ],
+    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+    "rankChange": 168,
+    "direction": "down",
+    "entryStatus": "RE_ENTRY"
+  },
+  {
+    "country": "BY",
+    "type": "daily",
+    "rank": 3,
+    "previousRank": 3,
+    "peakRank": 1,
+    "appearances": 882,
+    "streams": "5795",
+    "track": "Who",
+    "artists": [
+      "Jimin"
+    ],
+    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+    "rankChange": 0,
+    "direction": "=",
+    "entryStatus": "NO_CHANGE"
+  },
+  {
+    "country": "BY",
+    "type": "daily",
+    "rank": 12,
+    "previousRank": 7,
+    "peakRank": 2,
+    "appearances": 882,
+    "streams": "3262",
+    "track": "Be Mine",
+    "artists": [
+      "Jimin"
+    ],
+    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+    "rankChange": 5,
     "direction": "down",
     "entryStatus": "MOVED_DOWN"
   },
   {
     "country": "BY",
     "type": "daily",
-    "rank": 160,
-    "previousRank": 117,
-    "peakRank": 4,
-    "appearances": 652,
-    "streams": "1192",
-    "track": "Rebirth (Intro)",
+    "rank": 83,
+    "previousRank": 43,
+    "peakRank": 3,
+    "appearances": 840,
+    "streams": "1603",
+    "track": "Like Crazy",
     "artists": [
       "Jimin"
     ],
-    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 43,
+    "image": "https://i.scdn.co/image/ab67616d00001e022b46078245d0120690eb560d",
+    "rankChange": 40,
+    "direction": "down",
+    "entryStatus": "MOVED_DOWN"
+  },
+  {
+    "country": "BY",
+    "type": "daily",
+    "rank": 92,
+    "previousRank": 54,
+    "peakRank": 4,
+    "appearances": 140,
+    "streams": "1552",
+    "track": "Set Me Free Pt.2",
+    "artists": [
+      "Jimin"
+    ],
+    "image": "https://i.scdn.co/image/ab67616d00001e024f4ec2c2a865569bd4a067a4",
+    "rankChange": 38,
     "direction": "down",
     "entryStatus": "MOVED_DOWN"
   }
