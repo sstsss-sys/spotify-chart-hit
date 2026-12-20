@@ -70,69 +70,52 @@
   {
     "country": "CL",
     "type": "daily",
-    "rank": 46,
-    "previousRank": 32,
+    "rank": 40,
+    "previousRank": 46,
     "peakRank": 1,
-    "appearances": 822,
-    "streams": "60932",
+    "appearances": 823,
+    "streams": "60898",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 14,
-    "direction": "down",
-    "entryStatus": "MOVED_DOWN"
+    "rankChange": 6,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
   },
   {
     "country": "CR",
     "type": "daily",
-    "rank": 77,
-    "previousRank": 43,
+    "rank": 49,
+    "previousRank": 77,
     "peakRank": 1,
-    "appearances": 864,
-    "streams": "10660",
+    "appearances": 865,
+    "streams": "13250",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 34,
-    "direction": "down",
-    "entryStatus": "MOVED_DOWN"
-  },
-  {
-    "country": "PY",
-    "type": "daily",
-    "rank": 118,
-    "previousRank": -1,
-    "peakRank": 1,
-    "appearances": 805,
-    "streams": "6315",
-    "track": "Who",
-    "artists": [
-      "Jimin"
-    ],
-    "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 119,
-    "direction": "down",
-    "entryStatus": "RE_ENTRY"
+    "rankChange": 28,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
   },
   {
     "country": "VE",
     "type": "daily",
-    "rank": 52,
-    "previousRank": 11,
+    "rank": 30,
+    "previousRank": 52,
     "peakRank": 1,
-    "appearances": 839,
-    "streams": "11065",
+    "appearances": 840,
+    "streams": "12131",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 41,
-    "direction": "down",
-    "entryStatus": "MOVED_DOWN"
+    "rankChange": 22,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
   }
 ]
