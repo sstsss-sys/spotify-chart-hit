@@ -67,66 +67,53 @@
   {
     "country": "JP",
     "type": "daily",
-    "rank": 134,
-    "previousRank": 131,
+    "rank": 127,
+    "previousRank": 134,
     "peakRank": 13,
-    "appearances": 1389,
+    "appearances": 1390,
     "artist": "Jimin",
     "image": "https://i.scdn.co/image/ab67616100005174cf3a9c35db52ba44f3b921e3",
-    "rankChange": 3,
-    "direction": "down",
-    "entryStatus": "MOVED_DOWN"
+    "rankChange": 7,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
   },
   {
     "country": "KZ",
     "type": "daily",
-    "rank": 174,
-    "previousRank": 167,
+    "rank": 173,
+    "previousRank": 174,
     "peakRank": 1,
-    "appearances": 1029,
+    "appearances": 1030,
     "artist": "Jimin",
     "image": "https://i.scdn.co/image/ab67616100005174cf3a9c35db52ba44f3b921e3",
-    "rankChange": 7,
-    "direction": "down",
-    "entryStatus": "MOVED_DOWN"
+    "rankChange": 1,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
   },
   {
     "country": "SG",
     "type": "daily",
-    "rank": 116,
-    "previousRank": 125,
+    "rank": 120,
+    "previousRank": 116,
     "peakRank": 2,
-    "appearances": 1423,
+    "appearances": 1424,
     "artist": "Jimin",
     "image": "https://i.scdn.co/image/ab67616100005174cf3a9c35db52ba44f3b921e3",
-    "rankChange": 9,
-    "direction": "up",
-    "entryStatus": "MOVED_UP"
+    "rankChange": 4,
+    "direction": "down",
+    "entryStatus": "MOVED_DOWN"
   },
   {
     "country": "KR",
     "type": "daily",
-    "rank": 33,
-    "previousRank": 35,
+    "rank": 35,
+    "previousRank": 33,
     "peakRank": 1,
-    "appearances": 1596,
+    "appearances": 1597,
     "artist": "Jimin",
     "image": "https://i.scdn.co/image/ab67616100005174cf3a9c35db52ba44f3b921e3",
     "rankChange": 2,
-    "direction": "up",
-    "entryStatus": "MOVED_UP"
-  },
-  {
-    "country": "TH",
-    "type": "daily",
-    "rank": 144,
-    "previousRank": -1,
-    "peakRank": 1,
-    "appearances": 1407,
-    "artist": "Jimin",
-    "image": "https://i.scdn.co/image/ab67616100005174cf3a9c35db52ba44f3b921e3",
-    "rankChange": 145,
     "direction": "down",
-    "entryStatus": "RE_ENTRY"
+    "entryStatus": "MOVED_DOWN"
   }
 ]
