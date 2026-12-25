@@ -70,34 +70,34 @@
   {
     "country": "CL",
     "type": "daily",
-    "rank": 46,
-    "previousRank": 41,
+    "rank": 69,
+    "previousRank": 46,
     "peakRank": 1,
-    "appearances": 827,
-    "streams": "58772",
+    "appearances": 828,
+    "streams": "62402",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 5,
+    "rankChange": 23,
     "direction": "down",
     "entryStatus": "MOVED_DOWN"
   },
   {
     "country": "CR",
     "type": "daily",
-    "rank": 36,
-    "previousRank": 31,
+    "rank": 142,
+    "previousRank": 36,
     "peakRank": 1,
-    "appearances": 869,
-    "streams": "14008",
+    "appearances": 870,
+    "streams": "9838",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 5,
+    "rankChange": 106,
     "direction": "down",
     "entryStatus": "MOVED_DOWN"
   }
