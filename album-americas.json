@@ -2,32 +2,32 @@
   {
     "country": "CL",
     "type": "weekly",
-    "rank": 95,
-    "previousRank": 106,
+    "rank": 115,
+    "previousRank": 95,
     "peakRank": 5,
-    "appearances": 118,
+    "appearances": 119,
     "album": "MUSE (WANDER ver.)",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e0282601539d4a27061ad90eacb",
-    "rankChange": 11,
-    "direction": "up",
-    "entryStatus": "MOVED_UP"
+    "rankChange": 20,
+    "direction": "down",
+    "entryStatus": "MOVED_DOWN"
   },
   {
     "country": "VE",
     "type": "weekly",
-    "rank": 57,
-    "previousRank": 41,
+    "rank": 182,
+    "previousRank": 57,
     "peakRank": 1,
-    "appearances": 122,
+    "appearances": 123,
     "album": "MUSE (WANDER ver.)",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e0282601539d4a27061ad90eacb",
-    "rankChange": 16,
+    "rankChange": 125,
     "direction": "down",
     "entryStatus": "MOVED_DOWN"
   }
