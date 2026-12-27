@@ -70,86 +70,86 @@
   {
     "country": "BY",
     "type": "daily",
-    "rank": 7,
-    "previousRank": 5,
+    "rank": 4,
+    "previousRank": 7,
     "peakRank": 1,
-    "appearances": 890,
-    "streams": "5226",
+    "appearances": 891,
+    "streams": "6629",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 2,
-    "direction": "down",
-    "entryStatus": "MOVED_DOWN"
+    "rankChange": 3,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
   },
   {
     "country": "BY",
     "type": "daily",
-    "rank": 21,
-    "previousRank": 20,
+    "rank": 33,
+    "previousRank": 21,
     "peakRank": 2,
-    "appearances": 890,
-    "streams": "3546",
+    "appearances": 891,
+    "streams": "2954",
     "track": "Be Mine",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 1,
+    "rankChange": 12,
     "direction": "down",
     "entryStatus": "MOVED_DOWN"
   },
   {
     "country": "BY",
     "type": "daily",
-    "rank": 116,
-    "previousRank": 110,
-    "peakRank": 3,
-    "appearances": 846,
-    "streams": "1798",
-    "track": "Like Crazy",
-    "artists": [
-      "Jimin"
-    ],
-    "image": "https://i.scdn.co/image/ab67616d00001e022b46078245d0120690eb560d",
-    "rankChange": 6,
-    "direction": "down",
-    "entryStatus": "MOVED_DOWN"
-  },
-  {
-    "country": "BY",
-    "type": "daily",
-    "rank": 200,
-    "previousRank": -1,
+    "rank": 107,
+    "previousRank": 200,
     "peakRank": 4,
-    "appearances": 145,
-    "streams": "1395",
+    "appearances": 146,
+    "streams": "1770",
     "track": "Set Me Free Pt.2",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e024f4ec2c2a865569bd4a067a4",
-    "rankChange": 201,
+    "rankChange": 93,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
+  },
+  {
+    "country": "BY",
+    "type": "daily",
+    "rank": 200,
+    "previousRank": 116,
+    "peakRank": 3,
+    "appearances": 847,
+    "streams": "1333",
+    "track": "Like Crazy",
+    "artists": [
+      "Jimin"
+    ],
+    "image": "https://i.scdn.co/image/ab67616d00001e022b46078245d0120690eb560d",
+    "rankChange": 84,
     "direction": "down",
-    "entryStatus": "RE_ENTRY"
+    "entryStatus": "MOVED_DOWN"
   },
   {
     "country": "CZ",
     "type": "daily",
-    "rank": 159,
-    "previousRank": -1,
+    "rank": 136,
+    "previousRank": 159,
     "peakRank": 1,
-    "appearances": 529,
-    "streams": "10208",
+    "appearances": 530,
+    "streams": "10776",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 160,
-    "direction": "down",
-    "entryStatus": "RE_ENTRY"
+    "rankChange": 23,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
   }
 ]
