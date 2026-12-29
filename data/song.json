@@ -1,5 +1,5 @@
 {
-  "dailyLastUpdate": "2026-12-27",
+  "dailyLastUpdate": "2026-12-28",
   "weeklyLastUpdate": "2026-12-24",
   "entries": [
     {
@@ -73,51 +73,51 @@
     {
       "country": "BY",
       "type": "daily",
-      "rank": 4,
+      "rank": 6,
       "previousRank": 4,
       "peakRank": 1,
-      "appearances": 892,
-      "streams": "5457",
+      "appearances": 893,
+      "streams": "5120",
       "track": "Who",
       "artists": [
         "Jimin"
       ],
       "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-      "rankChange": 0,
-      "direction": "=",
-      "entryStatus": "NO_CHANGE"
-    },
-    {
-      "country": "BY",
-      "type": "daily",
-      "rank": 68,
-      "previousRank": 33,
-      "peakRank": 2,
-      "appearances": 892,
-      "streams": "2072",
-      "track": "Be Mine",
-      "artists": [
-        "Jimin"
-      ],
-      "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-      "rankChange": 35,
+      "rankChange": 2,
       "direction": "down",
       "entryStatus": "MOVED_DOWN"
     },
     {
       "country": "BY",
       "type": "daily",
-      "rank": 120,
-      "previousRank": 107,
+      "rank": 38,
+      "previousRank": 68,
+      "peakRank": 2,
+      "appearances": 893,
+      "streams": "2767",
+      "track": "Be Mine",
+      "artists": [
+        "Jimin"
+      ],
+      "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+      "rankChange": 30,
+      "direction": "up",
+      "entryStatus": "MOVED_UP"
+    },
+    {
+      "country": "BY",
+      "type": "daily",
+      "rank": 136,
+      "previousRank": 120,
       "peakRank": 4,
-      "appearances": 147,
-      "streams": "1585",
+      "appearances": 148,
+      "streams": "1574",
       "track": "Set Me Free Pt.2",
       "artists": [
         "Jimin"
       ],
       "image": "https://i.scdn.co/image/ab67616d00001e024f4ec2c2a865569bd4a067a4",
-      "rankChange": 13,
+      "rankChange": 16,
       "direction": "down",
       "entryStatus": "MOVED_DOWN"
     },
@@ -142,18 +142,18 @@
       "country": "CL",
       "type": "daily",
       "rank": 60,
-      "previousRank": 42,
+      "previousRank": 60,
       "peakRank": 1,
-      "appearances": 831,
-      "streams": "44743",
+      "appearances": 832,
+      "streams": "49284",
       "track": "Who",
       "artists": [
         "Jimin"
       ],
       "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-      "rankChange": 18,
-      "direction": "down",
-      "entryStatus": "MOVED_DOWN"
+      "rankChange": 0,
+      "direction": "=",
+      "entryStatus": "NO_CHANGE"
     },
     {
       "country": "CR",
@@ -175,19 +175,19 @@
     {
       "country": "CR",
       "type": "daily",
-      "rank": 30,
-      "previousRank": 64,
+      "rank": 92,
+      "previousRank": 30,
       "peakRank": 1,
-      "appearances": 872,
-      "streams": "13095",
+      "appearances": 873,
+      "streams": "8910",
       "track": "Who",
       "artists": [
         "Jimin"
       ],
       "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-      "rankChange": 34,
-      "direction": "up",
-      "entryStatus": "MOVED_UP"
+      "rankChange": 62,
+      "direction": "down",
+      "entryStatus": "MOVED_DOWN"
     },
     {
       "country": "JP",
@@ -209,19 +209,19 @@
     {
       "country": "JP",
       "type": "daily",
-      "rank": 96,
-      "previousRank": 99,
+      "rank": 97,
+      "previousRank": 96,
       "peakRank": 1,
-      "appearances": 891,
-      "streams": "77704",
+      "appearances": 892,
+      "streams": "75471",
       "track": "Who",
       "artists": [
         "Jimin"
       ],
       "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-      "rankChange": 3,
-      "direction": "up",
-      "entryStatus": "MOVED_UP"
+      "rankChange": 1,
+      "direction": "down",
+      "entryStatus": "MOVED_DOWN"
     },
     {
       "country": "KR",
@@ -261,35 +261,35 @@
       "country": "KR",
       "type": "daily",
       "rank": 6,
-      "previousRank": 4,
+      "previousRank": 6,
       "peakRank": 1,
-      "appearances": 892,
-      "streams": "61035",
+      "appearances": 893,
+      "streams": "62337",
       "track": "Who",
       "artists": [
         "Jimin"
       ],
       "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-      "rankChange": 2,
-      "direction": "down",
-      "entryStatus": "MOVED_DOWN"
+      "rankChange": 0,
+      "direction": "=",
+      "entryStatus": "NO_CHANGE"
     },
     {
       "country": "KR",
       "type": "daily",
-      "rank": 144,
-      "previousRank": 108,
+      "rank": 134,
+      "previousRank": 144,
       "peakRank": 2,
-      "appearances": 866,
-      "streams": "14196",
+      "appearances": 867,
+      "streams": "14260",
       "track": "Be Mine",
       "artists": [
         "Jimin"
       ],
       "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-      "rankChange": 36,
-      "direction": "down",
-      "entryStatus": "MOVED_DOWN"
+      "rankChange": 10,
+      "direction": "up",
+      "entryStatus": "MOVED_UP"
     },
     {
       "country": "KZ",
@@ -328,19 +328,36 @@
     {
       "country": "SG",
       "type": "daily",
-      "rank": 11,
-      "previousRank": 12,
+      "rank": 20,
+      "previousRank": 11,
       "peakRank": 1,
-      "appearances": 890,
-      "streams": "18256",
+      "appearances": 891,
+      "streams": "18343",
       "track": "Who",
       "artists": [
         "Jimin"
       ],
       "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-      "rankChange": 1,
-      "direction": "up",
-      "entryStatus": "MOVED_UP"
+      "rankChange": 9,
+      "direction": "down",
+      "entryStatus": "MOVED_DOWN"
+    },
+    {
+      "country": "TH",
+      "type": "daily",
+      "rank": 87,
+      "previousRank": -1,
+      "peakRank": 1,
+      "appearances": 831,
+      "streams": "55775",
+      "track": "Who",
+      "artists": [
+        "Jimin"
+      ],
+      "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
+      "rankChange": 88,
+      "direction": "down",
+      "entryStatus": "RE_ENTRY"
     },
     {
       "country": "VE",
