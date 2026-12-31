@@ -54,26 +54,26 @@
   {
     "country": "JP",
     "type": "daily",
-    "rank": 144,
-    "previousRank": 140,
+    "rank": 129,
+    "previousRank": 144,
     "peakRank": 13,
-    "appearances": 1399,
+    "appearances": 1400,
     "artist": "Jimin",
     "image": "https://i.scdn.co/image/ab67616100005174cf3a9c35db52ba44f3b921e3",
-    "rankChange": 4,
-    "direction": "down",
-    "entryStatus": "MOVED_DOWN"
+    "rankChange": 15,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
   },
   {
     "country": "SG",
     "type": "daily",
-    "rank": 120,
-    "previousRank": 129,
+    "rank": 119,
+    "previousRank": 120,
     "peakRank": 2,
-    "appearances": 1433,
+    "appearances": 1434,
     "artist": "Jimin",
     "image": "https://i.scdn.co/image/ab67616100005174cf3a9c35db52ba44f3b921e3",
-    "rankChange": 9,
+    "rankChange": 1,
     "direction": "up",
     "entryStatus": "MOVED_UP"
   },
@@ -81,13 +81,13 @@
     "country": "KR",
     "type": "daily",
     "rank": 22,
-    "previousRank": 26,
+    "previousRank": 22,
     "peakRank": 1,
-    "appearances": 1606,
+    "appearances": 1607,
     "artist": "Jimin",
     "image": "https://i.scdn.co/image/ab67616100005174cf3a9c35db52ba44f3b921e3",
-    "rankChange": 4,
-    "direction": "up",
-    "entryStatus": "MOVED_UP"
+    "rankChange": 0,
+    "direction": "=",
+    "entryStatus": "NO_CHANGE"
   }
 ]
