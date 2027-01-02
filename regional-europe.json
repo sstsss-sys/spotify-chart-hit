@@ -2,11 +2,11 @@
   {
     "country": "BY",
     "type": "weekly",
-    "rank": 4,
-    "previousRank": 3,
+    "rank": 5,
+    "previousRank": 4,
     "peakRank": 1,
-    "appearances": 127,
-    "streams": "37747",
+    "appearances": 128,
+    "streams": "38584",
     "track": "Who",
     "artists": [
       "Jimin"
@@ -19,86 +19,103 @@
   {
     "country": "BY",
     "type": "weekly",
-    "rank": 17,
-    "previousRank": 7,
+    "rank": 43,
+    "previousRank": 17,
     "peakRank": 2,
-    "appearances": 127,
-    "streams": "21288",
+    "appearances": 128,
+    "streams": "19000",
     "track": "Be Mine",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 10,
+    "rankChange": 26,
     "direction": "down",
     "entryStatus": "MOVED_DOWN"
   },
   {
     "country": "BY",
     "type": "weekly",
-    "rank": 123,
-    "previousRank": 54,
-    "peakRank": 4,
-    "appearances": 122,
-    "streams": "10802",
-    "track": "Like Crazy",
-    "artists": [
-      "Jimin"
-    ],
-    "image": "https://i.scdn.co/image/ab67616d00001e022b46078245d0120690eb560d",
-    "rankChange": 69,
-    "direction": "down",
-    "entryStatus": "MOVED_DOWN"
-  },
-  {
-    "country": "BY",
-    "type": "weekly",
-    "rank": 163,
-    "previousRank": 46,
+    "rank": 152,
+    "previousRank": 163,
     "peakRank": 7,
-    "appearances": 20,
-    "streams": "9479",
+    "appearances": 21,
+    "streams": "10977",
     "track": "Set Me Free Pt.2",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e024f4ec2c2a865569bd4a067a4",
-    "rankChange": 117,
+    "rankChange": 11,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
+  },
+  {
+    "country": "BY",
+    "type": "weekly",
+    "rank": 176,
+    "previousRank": 123,
+    "peakRank": 4,
+    "appearances": 123,
+    "streams": "10047",
+    "track": "Like Crazy",
+    "artists": [
+      "Jimin"
+    ],
+    "image": "https://i.scdn.co/image/ab67616d00001e022b46078245d0120690eb560d",
+    "rankChange": 53,
     "direction": "down",
     "entryStatus": "MOVED_DOWN"
   },
   {
     "country": "BY",
     "type": "daily",
-    "rank": 14,
-    "previousRank": 10,
+    "rank": 4,
+    "previousRank": 14,
     "peakRank": 1,
-    "appearances": 896,
-    "streams": "5808",
+    "appearances": 897,
+    "streams": "4451",
     "track": "Who",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 4,
-    "direction": "down",
-    "entryStatus": "MOVED_DOWN"
+    "rankChange": 10,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
   },
   {
     "country": "BY",
     "type": "daily",
-    "rank": 103,
-    "previousRank": 79,
+    "rank": 49,
+    "previousRank": 103,
     "peakRank": 2,
-    "appearances": 896,
-    "streams": "2196",
+    "appearances": 897,
+    "streams": "2127",
     "track": "Be Mine",
     "artists": [
       "Jimin"
     ],
     "image": "https://i.scdn.co/image/ab67616d00001e02f02c451189a709b9a952aaec",
-    "rankChange": 24,
+    "rankChange": 54,
+    "direction": "up",
+    "entryStatus": "MOVED_UP"
+  },
+  {
+    "country": "BY",
+    "type": "daily",
+    "rank": 121,
+    "previousRank": -1,
+    "peakRank": 4,
+    "appearances": 150,
+    "streams": "1412",
+    "track": "Set Me Free Pt.2",
+    "artists": [
+      "Jimin"
+    ],
+    "image": "https://i.scdn.co/image/ab67616d00001e024f4ec2c2a865569bd4a067a4",
+    "rankChange": 122,
     "direction": "down",
-    "entryStatus": "MOVED_DOWN"
+    "entryStatus": "RE_ENTRY"
   }
 ]
