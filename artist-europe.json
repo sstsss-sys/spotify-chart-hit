@@ -15,13 +15,13 @@
   {
     "country": "BY",
     "type": "daily",
-    "rank": 38,
-    "previousRank": 45,
+    "rank": 32,
+    "previousRank": 38,
     "peakRank": 1,
-    "appearances": 1060,
+    "appearances": 1061,
     "artist": "Jimin",
     "image": "https://i.scdn.co/image/ab67616100005174cf3a9c35db52ba44f3b921e3",
-    "rankChange": 7,
+    "rankChange": 6,
     "direction": "up",
     "entryStatus": "MOVED_UP"
   }
